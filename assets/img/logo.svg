@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 1000" fill="none" role="img" aria-label="Dr. Weiser Rechtsanwalt Logo">
+  <title>MW Monogramm – Dr. Weiser Rechtsanwalt</title>
+  <g stroke="#C8102E" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- left flat baseline -->
+    <path d="M0,520 L228,520" stroke-width="48"/>
+    <!-- rise into M peak 1 -->
+    <path d="M228,520 C255,360 280,210 328,64" stroke-width="42"/>
+    <!-- small curled overshoot at M peak 1 -->
+    <path d="M312,82 C300,44 338,18 356,42 C368,58 350,70 328,64" stroke-width="15"/>
+    <!-- descend into M valley -->
+    <path d="M328,64 C362,150 398,300 430,458" stroke-width="34"/>
+    <!-- rise into M peak 2 -->
+    <path d="M430,458 C464,300 500,150 543,58" stroke-width="40"/>
+    <!-- small curled overshoot at M peak 2 -->
+    <path d="M525,78 C513,38 555,14 572,40 C583,58 562,70 543,58" stroke-width="15"/>
+    <!-- long diagonal descent M -> W -->
+    <path d="M543,58 C618,250 700,560 770,866" stroke-width="50"/>
+    <!-- rise into W peak 1 -->
+    <path d="M770,866 C796,716 822,566 850,468" stroke-width="34"/>
+    <!-- descend into sharp W cusp -->
+    <path d="M850,468 C874,600 908,758 935,878" stroke-width="26"/>
+    <!-- rise into W peak 2 -->
+    <path d="M935,878 C958,758 992,600 1015,468" stroke-width="34"/>
+    <!-- continue rising toward right baseline -->
+    <path d="M1015,468 C1050,378 1090,320 1138,290" stroke-width="42"/>
+    <!-- right flat baseline (raised) -->
+    <path d="M1138,290 L1350,290" stroke-width="48"/>
+  </g>
+</svg>
